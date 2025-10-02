@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: black;
+  color: #6c50d3;
+  font-family: monospace;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;     
+  min-height: 100vh;       
+  text-align: center;
+  gap: 20px;               
+}
+
+h1, h2, h3, p, ul, li {
+  margin: 5px 0;
+}
